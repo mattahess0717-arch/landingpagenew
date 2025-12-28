@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CashflowChallenge | Launch Your Business Idea</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Bebas+Neue&display=swap');
+        
+        body { 
+            font-family: 'Plus Jakarta Sans', sans-serif; 
+            scroll-behavior: smooth; 
+            background-color: #0f0a1e; 
+            color: #f8fafc; 
+            overflow-x: hidden;
+        }
+
+        .headline-font {
+            font-family: 'Bebas Neue', sans-serif;
+            letter-spacing: 0.02em;
+            line-height: 1.1;
+        }
+
+        /* PERMANENT FIX FOR CLIPPING */
+        .no-clip-span {
+            display: inline-block;
+            padding-right: 80px !important; /* Forces layout to keep space for italics */
+            margin-right: -80px;
+            overflow: visible !important;
+        }
+
+        .glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.05); }
+        
+        .card-gradient { 
+            background: linear-gradient(145deg, #1a142e 0%, #0f0a1e 100%); 
+            border: 1px solid rgba(6, 182, 212, 0.1); 
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); 
+        }
+        .card-gradient:hover { border-color: #06b6d4; transform: translateY(-8px); box-shadow: 0 20px 40px -20px rgba(6, 182, 212, 0.3); }
+        
+        .hero-glow { position: absolute; top: -20%; left: 50%; transform: translateX(-50%); width: 100%; height: 800px; background: radial-gradient(circle, rgba(139, 92, 246, 0.15) 0%, transparent 70%); z-index: -1; }
+        
+        .accent-text { background: linear-gradient(to right, #ec4899, #8b5cf6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+
+        .make-logo-lines { display: flex; gap: 3px; }
+        .make-line { width: 4px; height: 18px; background-color: white; border-radius: 2px; transform: skewX(-15deg); }
+
+        @keyframes float {
+            0% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(2deg); }
+            100% { transform: translateY(0px) rotate(0deg); }
+        }
+        .float-anim { animation: float 6s ease-in-out infinite; }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 px-8 py-6 flex justify-between items-center glass">
+        <div class="text-xl font-800 tracking-tighter uppercase italic">
+            CASHFLOW<span class="text-cyan-400 font-900">CHALLENGE</span>
+        </div>
+        <div class="hidden md:flex space-x-10 text-xs font-bold uppercase tracking-widest text-slate-400">
+            <a href="#machine" class="hover:text-cyan-400 transition">The Machine</a>
+            <a href="#agents" class="hover:text-cyan-400 transition">The Agents</a>
+            <a href="#portal" class="hover:text-cyan-400 transition">The Portal</a>
+            <a href="#support" class="hover:text-cyan-400 transition">Support</a>
+        </div>
+        <a href="#apply" class="bg-cyan-600 hover:bg-cyan-500 text-white px-6 py-2 rounded-full text-xs font-bold uppercase tracking-widest transition shadow-lg shadow-cyan-500/20">Apply to Join</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative pt-48 pb-32 px-8 overflow-visible">
+        <div class="hero-glow"></div>
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-16 overflow-visible">
+            
+            <div class="flex-1 text-center md:text-left overflow-visible">
+                <div class="inline-block px-4 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 text-[10px] md:text-sm font-bold uppercase tracking-[0.2em] mb-8">
+                    4X MORE OUTPUT. 100% LESS NOISE.
+                </div>
+                <h1 class="headline-font text-6xl md:text-8xl mb-8 text-white overflow-visible">
+                    LAUNCH YOUR BUSINESS IDEA IN DAYS, <br>
+                    <span class="accent-text italic no-clip-span">NOT MONTHS!</span>
+                </h1>
+                <p class="text-lg md:text-xl text-slate-400 max-w-2xl mb-12 font-medium leading-relaxed">
+                    Sales engines, AI agents, and automation — installed, integrated, inevitable.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-6 mb-16">
+                    <a href="#apply" class="bg-cyan-600 hover:bg-cyan-500 text-white px-12 py-5 rounded-2xl font-bold text-lg transition-all hover:scale-105 active:scale-95 shadow-2xl shadow-cyan-600/30 text-center uppercase">Get Launched</a>
+                </div>
+
+                <!-- Partners -->
+                <div class="pt-8 border-t border-white/5">
+                    <p class="text-[10px] font-bold text-slate-500 uppercase tracking-[0.3em] mb-6">AI Enabled Partners:</p>
+                    <div class="flex flex-wrap items-center gap-10 opacity-70">
+                        <div class="flex items-center gap-2 text-white font-bold text-xl tracking-tight"><i class="fa-solid fa-arrow-up-right-dots text-cyan-400"></i> HighLevel</div>
+                        <div class="flex items-center gap-2 text-white font-bold text-xl tracking-tight">
+                            <div class="w-8 h-6 bg-[#00f2ea] rounded-md relative flex items-center justify-center"><div class="w-full h-1 bg-[#0f0a1e] absolute -rotate-12"></div></div> FlowChat
+                        </div>
+                        <div class="flex items-center gap-3 text-white font-bold text-2xl tracking-tight">
+                            <div class="make-logo-lines"><div class="make-line"></div><div class="make-line"></div><div class="make-line"></div></div> make
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Colorful Robot SVG -->
+            <div class="flex-1 hidden md:flex justify-center relative">
+                <div class="absolute w-96 h-96 bg-violet-600/20 rounded-full blur-[120px] -z-10"></div>
+                <div class="float-anim">
+                    <svg width="400" height="400" viewBox="0 0 200 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="50" y="50" width="100" height="80" rx="20" fill="#1E1B4B" stroke="#06B6D4" stroke-width="4"/>
+                        <rect x="60" y="60" width="80" height="50" rx="10" fill="#0f0a1e"/>
+                        <circle cx="85" cy="85" r="10" fill="#06B6D4"><animate attributeName="opacity" values="1;0.5;1" dur="2s" repeatCount="indefinite" /></circle>
+                        <circle cx="115" cy="85" r="10" fill="#06B6D4"><animate attributeName="opacity" values="1;0.5;1" dur="2s" repeatCount="indefinite" /></circle>
+                        <rect x="85" y="110" width="30" height="4" rx="2" fill="#EC4899"/>
+                        <path d="M100 50V30" stroke="#EC4899" stroke-width="3"/><circle cx="100" cy="25" r="6" fill="#EC4899" class="animate-pulse"/>
+                        <rect x="65" y="130" width="70" height="60" rx="15" fill="#2E1065" stroke="#8B5CF6" stroke-width="3"/>
+                        <path d="M50 90L20 120" stroke="#06B6D4" stroke-width="6" stroke-linecap="round"/>
+                        <path d="M150 90L180 120" stroke="#06B6D4" stroke-width="6" stroke-linecap="round"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- The Machine Section -->
+    <section id="machine" class="py-24 px-8 max-w-6xl mx-auto border-t border-white/5">
+        <div class="grid md:grid-cols-2 gap-16 items-center">
+            <div>
+                <h2 class="text-4xl md:text-5xl headline-font text-white mb-6 leading-tight">The "One-Click" <br>Acquisition Stack</h2>
+                <p class="text-slate-400 mb-8 text-lg leading-relaxed">We provide you with a pre-configured, white-labeled ecosystem. No more technical headaches—just a proven machine that finds, tracks, and closes leads.</p>
+                <div class="space-y-8">
+                    <div class="flex gap-5">
+                        <div class="flex-shrink-0 w-14 h-14 rounded-2xl bg-pink-600/10 flex items-center justify-center text-pink-500 border border-pink-500/20 text-2xl"><i class="fa-solid fa-bolt"></i></div>
+                        <div>
+                            <h4 class="text-white font-bold text-xl mb-1">Precision Social Sourcing</h4>
+                            <p class="text-slate-500 text-sm">We give you a white-labeled outreach engine that scrapes prospects from any social platform in seconds.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-5">
+                        <div class="flex-shrink-0 w-14 h-14 rounded-2xl bg-cyan-600/10 flex items-center justify-center text-cyan-500 border border-cyan-500/20 text-2xl"><i class="fa-solid fa-robot"></i></div>
+                        <div>
+                            <h4 class="text-white font-bold text-xl mb-1">Automated Nurture Engines</h4>
+                            <p class="text-slate-500 text-sm">A full CRM environment with pre-built "Snapshots." SMS, Email, and reviews ready to deploy instantly.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="absolute -inset-4 bg-cyan-500/20 blur-3xl opacity-20"></div>
+                <div class="relative p-1 glass rounded-[2.5rem] bg-[#0f0a1e] p-10 border border-white/5 space-y-4">
+                    <div class="h-4 w-3/4 bg-white/5 rounded"></div>
+                    <div class="grid grid-cols-3 gap-4 py-4">
+                        <div class="h-20 bg-cyan-600/10 rounded-xl border border-cyan-500/20"></div>
+                        <div class="h-20 bg-white/5 rounded-xl"></div>
+                        <div class="h-20 bg-white/5 rounded-xl"></div>
+                    </div>
+                    <div class="h-32 bg-white/5 border border-white/5 rounded-xl"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Agent Force Section (All 8 AGENTS RESTORED) -->
+    <section id="agents" class="py-24 px-8 bg-[#0a0514]">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl md:text-6xl headline-font text-white text-center mb-16">Meet Your Agent Force</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Agent 1: Link -->
+                <div class="card-gradient p-8 rounded-3xl flex items-start gap-6 border-l-4 border-l-pink-500">
+                    <div class="w-16 h-16 rounded-2xl bg-pink-500/10 flex items-center justify-center text-3xl text-pink-500 flex-shrink-0"><i class="fa-solid fa-pen-nib"></i></div>
+                    <div>
+                        <h4 class="text-slate-400 font-bold mb-1">Meet <span class="text-white underline decoration-pink-500 underline-offset-4">Link</span>.</h4>
+                        <h3 class="headline-font text-2xl text-white mb-1">Your Content Marketing Agent</h3>
+                        <p class="text-slate-500 text-xs">From Trending to Published Blog Post in Minutes!</p>
+                    </div>
+                </div>
+                <!-- Agent 2: Scout -->
+                <div class="card-gradient p-8 rounded-3xl flex items-start gap-6 border-l-4 border-l-cyan-400">
+                    <div class="w-16 h-16 rounded-2xl bg-cyan-400/10 flex items-center justify-center text-3xl text-cyan-400 flex-shrink-0"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+                    <div>
+                        <h4 class="text-slate-400 font-bold mb-1">Meet <span class="text-white underline decoration-cyan-400 underline-offset-4">Scout</span>.</h4>
+                        <h3 class="headline-font text-2xl text-white mb-1">Your Intelligence Agent</h3>
+                        <p class="text-slate-500 text-xs">Stays ahead with competitive intelligence.</p>
+                    </div>
+                </div>
+                <!-- Agent 3: Snap -->
+                <div class="card-gradient p-8 rounded-3xl flex items-start gap-6 border-l-4 border-l-violet-500">
+                    <div class="w-16 h-16 rounded-2xl bg-violet-500/10 flex items-center justify-center text-3xl text-violet-500 flex-shrink-0"><i class="fa-solid fa-paper-plane"></i></div>
+                    <div>
+                        <h4 class="text-slate-400 font-bold mb-1">Meet <span class="text-white underline decoration-violet-500 underline-offset-4">Snap</span>.</h4>
+                        <h3 class="headline-font text-2xl text-white mb-1">Your Outbound Cold Email Agent</h3>
+                        <p class="text-slate-500 text-xs">B2B Prospecting on Autopilot - no ads required!</p>
+                    </div>
+                </div>
+                <!-- Agent 4: Rally -->
+                <div class="card-gradient p-8 rounded-3xl flex items-start gap-6 border-l-4 border-l-blue-500">
+                    <div class="w-16 h-16 rounded-2xl bg-blue-500/10 flex items-center justify-center text-3xl text-blue-500 flex-shrink-0"><i class="fa-solid fa-phone-volume"></i></div>
+                    <div>
+                        <h4 class="text-slate-400 font-bold mb-1">Meet <span class="text-white underline decoration-blue-500 underline-offset-4">Rally</span>.</h4>
+                        <h3 class="headline-font text-2xl text-white mb-1">Your Sales Call Show-up Agent</h3>
+                        <p class="text-slate-500 text-xs">Ensure your prospects show up to calls effortlessly.</p>
+                    </div>
+                </div>
+                <!-- Agent 5: Nova -->
+                <div class="card-gradient p-8 rounded-3xl flex items-start gap-6 border-l-4 border-l-pink-400">
+                    <div class="w-16 h-16 rounded-2xl bg-pink-400/10 flex items-center justify-center text-3xl text-pink-400 flex-shrink-0"><i class="fa-solid fa-chart-line"></i></div>
+                    <div>
+                        <h4 class="text-slate-400 font-bold mb-1">Meet <span class="text-white underline decoration-pink-400 underline-offset-4">Nova</span>.</h4>
+                        <h3 class="headline-font text-2xl text-white mb-1">Your Market Analysis Agent</h3>
+                        <p class="text-slate-500 text-xs">Customized trend tracking for your industry.</p>
+                    </div>
+                </div>
+                <!-- Agent 6: Coach -->
+                <div class="card-gradient p-8 rounded-3xl flex items-start gap-6 border-l-4 border-l-emerald-400">
+                    <div class="w-16 h-16 rounded-2xl bg-emerald-400/10 flex items-center justify-center text-3xl text-emerald-400 flex-shrink-0"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <div>
+                        <h4 class="text-slate-400 font-bold mb-1">Meet <span class="text-white underline decoration-emerald-400 underline-offset-4">Coach</span>.</h4>
+                        <h3 class="headline-font text-2xl text-white mb-1">Your Sales Trainer Agent</h3>
+                        <p class="text-slate-500 text-xs">Sales call grader and offer coach for your team.</p>
+                    </div>
+                </div>
+                <!-- Agent 7: Buzz -->
+                <div class="card-gradient p-8 rounded-3xl flex items-start gap-6 border-l-4 border-l-cyan-600">
+                    <div class="w-16 h-16 rounded-2xl bg-cyan-600/10 flex items-center justify-center text-3xl text-cyan-600 flex-shrink-0"><i class="fa-solid fa-hashtag"></i></div>
+                    <div>
+                        <h4 class="text-slate-400 font-bold mb-1">Meet <span class="text-white underline decoration-cyan-600 underline-offset-4">Buzz</span>.</h4>
+                        <h3 class="headline-font text-2xl text-white mb-1">Your Social Posting Agent</h3>
+                        <p class="text-slate-500 text-xs">Your 24/7 social media assistant on autopilot.</p>
+                    </div>
+                </div>
+                <!-- Agent 8: Guide -->
+                <div class="card-gradient p-8 rounded-3xl flex items-start gap-6 border-l-4 border-l-rose-500">
+                    <div class="w-16 h-16 rounded-2xl bg-rose-500/10 flex items-center justify-center text-3xl text-rose-500 flex-shrink-0"><i class="fa-solid fa-headset"></i></div>
+                    <div>
+                        <h4 class="text-slate-400 font-bold mb-1">Meet <span class="text-white underline decoration-rose-500 underline-offset-4">Guide</span>.</h4>
+                        <h3 class="headline-font text-2xl text-white mb-1">Your Customer Service Agent</h3>
+                        <p class="text-slate-500 text-xs">Answers like you and schedules meetings 24/7.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ACTION PLAN CALL BAR (Restored Position) -->
+    <section class="bg-black py-12 px-8 border-y border-white/5">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
+            <div class="flex items-center gap-8 text-left">
+                <div class="w-20 h-20 bg-white rounded-2xl flex items-center justify-center"><i class="fa-solid fa-phone-volume text-slate-900 text-4xl"></i></div>
+                <div><h2 class="headline-font text-4xl text-white mb-2">BOOK AN ACTION PLAN CALL</h2><p class="text-slate-400 text-lg">Grow your business online through smart automation!</p></div>
+            </div>
+            <a href="#apply" class="bg-cyan-500 hover:bg-cyan-400 text-white font-800 px-10 py-5 rounded-xl text-xl uppercase tracking-tighter transition-all shadow-lg shadow-cyan-500/20">Get Launched</a>
+        </div>
+    </section>
+
+    <!-- Training Portal Section -->
+    <section id="portal" class="py-24 px-8">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl md:text-6xl headline-font text-white text-center mb-16">Inside the Knowledge Base</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="md:col-span-2 card-gradient p-10 rounded-[2rem]">
+                    <h3 class="text-2xl font-bold text-white mb-4">Mastery Modules</h3>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="p-4 bg-white/5 rounded-xl border border-white/10 text-xs font-bold uppercase text-slate-400">Niche Selection 1.0</div>
+                        <div class="p-4 bg-white/5 rounded-xl border border-white/10 text-xs font-bold uppercase text-slate-400">The Sales Protocol</div>
+                        <div class="p-4 bg-white/5 rounded-xl border border-white/10 text-xs font-bold uppercase text-slate-400">Snapshot Deployment</div>
+                        <div class="p-4 bg-white/5 rounded-xl border border-white/10 text-xs font-bold uppercase text-slate-400">AI Copywriting</div>
+                    </div>
+                </div>
+                <div class="card-gradient p-10 rounded-[2rem]">
+                    <h3 class="text-2xl font-bold text-white mb-4">Script Vault</h3>
+                    <div class="w-full h-1 bg-cyan-600/20 rounded-full overflow-hidden"><div class="bg-cyan-500 h-full w-[85%]"></div></div>
+                    <p class="mt-4 text-[10px] font-bold text-cyan-400 uppercase">Updated: Dec 2025</p>
+                </div>
+                <!-- Slack Callout -->
+                <div class="md:col-span-3 card-gradient p-10 rounded-[2rem] flex flex-col md:flex-row justify-between items-center gap-8">
+                    <div><h3 class="text-2xl font-bold text-white mb-2">Live Support & Review</h3><p class="text-slate-400">Bring your pipeline, we'll audit your DMs on the spot.</p></div>
+                    <div class="flex items-center gap-4">
+                        <div class="flex -space-x-3"><div class="w-10 h-10 rounded-full bg-violet-900 border-2 border-black"></div><div class="w-10 h-10 rounded-full bg-cyan-900 border-2 border-black"></div></div>
+                        <div class="text-sm font-bold text-cyan-400 uppercase tracking-widest">Join the active Slack</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Support Section -->
+    <section id="support" class="py-24 px-8 max-w-4xl mx-auto text-center border-b border-white/5">
+        <h2 class="text-4xl headline-font text-white mb-12">You Aren't Doing This Alone</h2>
+        <div class="grid md:grid-cols-2 gap-12 text-left">
+            <div class="p-8 border-l-2 border-pink-500 bg-pink-500/5">
+                <h4 class="font-bold text-white mb-2 uppercase tracking-widest text-sm text-pink-400">Strategy Calls</h4>
+                <p class="text-slate-400 text-sm">Every Friday tech and metrics troubleshoot.</p>
+            </div>
+            <div class="p-8 border-l-2 border-cyan-400 bg-cyan-400/5">
+                <h4 class="font-bold text-white mb-2 uppercase tracking-widest text-sm text-cyan-400">Tech Concierge</h4>
+                <p class="text-slate-400 text-sm">Reviews for your first client builds.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Application Form Section -->
+    <section id="apply" class="py-32 px-8 relative overflow-visible">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-5xl md:text-7xl headline-font text-white mb-6">Take Command <br>of Your Future</h2>
+            <div class="bg-black/20 p-8 md:p-12 rounded-[3rem] border border-white/5 shadow-2xl backdrop-blur-xl">
+                <form class="grid grid-cols-1 md:grid-cols-2 gap-6 text-left">
+                    <input type="text" class="w-full bg-white/5 border border-white/10 rounded-2xl p-4 text-white focus:outline-cyan-600" placeholder="Full Name">
+                    <input type="email" class="w-full bg-white/5 border border-white/10 rounded-2xl p-4 text-white focus:outline-cyan-600" placeholder="Email Address">
+                    <div class="md:col-span-2 space-y-2">
+                        <label class="text-[10px] font-bold uppercase tracking-widest text-slate-500 ml-4">Monthly revenue status?</label>
+                        <select class="w-full bg-white/5 border border-white/10 rounded-2xl p-4 text-white focus:outline-cyan-600 appearance-none">
+                            <option class="bg-slate-900">I'm just getting started</option>
+                            <option class="bg-slate-900">I haven't started yet</option>
+                            <option class="bg-slate-900">$1,000 - $5,000 / month</option>
+                            <option class="bg-slate-900">$10,000+ / month</option>
+                        </select>
+                    </div>
+                    <button class="md:col-span-2 mt-4 bg-cyan-600 hover:bg-cyan-500 text-white font-800 text-xl py-6 rounded-[2rem] uppercase shadow-lg shadow-cyan-600/20 tracking-widest transition-all">Submit Application</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-16 text-center border-t border-white/5">
+        <div class="text-xl font-900 tracking-tighter uppercase italic text-slate-500 mb-6">
+            CASHFLOW<span class="text-slate-700">CHALLENGE</span>
+        </div>
+        <p class="text-slate-700 text-[10px] uppercase tracking-[0.3em]">&copy; 2025 CashflowChallenge Global.</p>
+    </footer>
+
+</body>
+</html>
